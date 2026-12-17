@@ -384,6 +384,128 @@ table.t td.num{text-align:right;font-weight:800;color:var(--c);white-space:nowra
   .next b{font-size:20px}
   .logo small{display:none}
 }
+
+/* ---------- 모바일 전용 배치 ---------- */
+.mnav{display:none}
+.swipe-hint{display:none}
+@media (max-width:700px){
+  body{font-size:15px;padding-bottom:74px}
+  header.hd nav{display:none}
+  header.hd .in{height:56px}
+  .mnav{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:10px;right:10px;bottom:10px;z-index:40;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:20px;box-shadow:0 12px 34px rgba(15,23,42,.16);padding:6px}
+  .mnav a{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:10.5px;font-weight:700;color:var(--mute);padding:6px 0;border-radius:14px;cursor:pointer}
+  .mnav a i{font-style:normal;width:22px;height:22px;border-radius:8px;display:grid;place-items:center;font-size:12px;color:#fff;background:#cbd5e1}
+  .mnav a.tp i,.mnav a.srk i,.mnav a.cg i{background:linear-gradient(135deg,var(--c),var(--c2))}
+  .mnav a.home i{background:var(--brand)}
+  .mnav a.ct i{background:#0f172a}
+  .mnav a.on{background:#f3f1ee;color:var(--ink)}
+  /* 첫 화면: 사진 먼저, 작게 */
+  .intro{padding:26px 0 34px}
+  .intro .wrap{gap:26px}
+  .photo{order:-1;max-width:190px;margin:4px auto 0}
+  .photo .ring{inset:-9px;border-radius:30px}
+  .photo .frame{border-radius:24px;border-width:4px}
+  .chip{padding:6px 9px;font-size:11px;border-radius:11px;gap:6px}
+  .chip i{width:20px;height:20px;font-size:11px;border-radius:6px}
+  .chip small{font-size:9.5px}
+  .chip.a{left:-62px;top:8%}.chip.b{right:-66px;top:58%}.chip.c{display:none}
+  .badge{font-size:12px;padding:5px 12px 5px 9px}
+  .intro h1{font-size:29px;margin:16px 0 12px;letter-spacing:-.03em}
+  .intro .lead{font-size:15px}
+  .intro .who{margin-top:16px}
+  .intro .who b{font-size:19px}
+  .btns{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:18px}
+  .btns .pri{grid-column:1/-1}
+  .btn{justify-content:center;padding:12px 10px;font-size:14.5px}
+  /* 숫자 띠: 옆으로 넘기기 */
+  .stats .row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:18px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  .stats .row::-webkit-scrollbar{display:none}
+  .stat{flex:0 0 42%;scroll-snap-align:start;padding:14px 14px;border-bottom:0}
+  .stat:last-child{grid-column:auto}
+  .stat b{font-size:23px}
+  .stat span{font-size:12px;line-height:1.4;display:block}
+  .stat em{font-size:10px}
+  .blk{padding-top:56px}
+  .blk h2,.contact h2{font-size:25px}
+  .blk .desc{font-size:15px}
+  .about{gap:18px;margin-top:18px}
+  .about p{font-size:15px}
+  .str{grid-template-columns:42px 1fr;gap:12px;padding:14px 16px}
+  .str .ic{width:42px;height:42px;font-size:20px;border-radius:12px}
+  .str h4{font-size:15.5px}.str p{font-size:13.5px}
+  /* 프로젝트 카드: 화면 먼저, 짧게 */
+  .shows{gap:18px;margin-top:22px}
+  .show{border-radius:22px}
+  .show .vis{order:-1;min-height:0;padding:22px 20px 18px}
+  .show:nth-child(even) .txt{order:0}
+  .browser{transform:none}
+  .browser .bar{height:18px}.browser .bar i{width:7px;height:7px}
+  .pmock{width:92px;border-radius:18px;padding:5px}.pmock img{border-radius:13px}
+  .pmock:nth-child(2){width:104px}
+  .show .txt{padding:20px 20px 22px}
+  .show h3{font-size:25px}
+  .show .one{font-size:14.5px;margin-bottom:12px}
+  .show .role{margin-bottom:14px}
+  .show .role span{font-size:11.5px;padding:3px 9px}
+  .show .ks{gap:6px}
+  .show .ks div{padding:9px 8px;border-radius:11px}
+  .show .ks b{font-size:17px}
+  .show .ks span{font-size:11px}
+  .show .more{margin-top:14px}
+  .two{gap:16px;margin-top:18px}
+  .panel{padding:20px 18px;border-radius:20px}
+  .ji b{font-size:15px}.ji span{font-size:13.5px}
+  .tag{font-size:12px;padding:4px 10px}
+  .cert{padding:10px 12px}
+  .certs{grid-template-columns:1fr 1fr}
+  .contact{margin-top:60px}
+  .contact .wrap{padding-top:48px;padding-bottom:48px;gap:24px}
+  .lk{padding:12px 14px;grid-template-columns:38px 1fr auto}
+  .lk i{width:38px;height:38px}
+  .lk b{font-size:14px}
+  /* 프로젝트 상세 */
+  .phero .wrap{padding-top:22px;padding-bottom:28px}
+  .back{margin-bottom:12px}
+  .phero h1{font-size:30px}
+  .phero .sub{font-size:14.5px}
+  .phero .meta{grid-template-columns:1fr 1fr;gap:6px;margin-top:16px}
+  .phero .meta div{padding:7px 10px;font-size:12.5px}
+  .phero .ks{gap:6px}
+  .phero .ks div{padding:9px 8px;border-radius:11px}
+  .phero .ks b{font-size:17px}
+  .phero .ks span{font-size:11px;line-height:1.35;display:block}
+  .pbody{padding-top:18px}
+  .pmain section{margin-bottom:14px;scroll-margin-top:66px}
+  .card{padding:20px 16px;border-radius:20px}
+  .sec-h{gap:10px;margin-bottom:14px}
+  .sec-h .no{width:32px;height:32px;border-radius:10px;font-size:12.5px}
+  .sec-h h2{font-size:20px}
+  .sec-h .hint{font-size:12.5px;margin:0}
+  .ps .box{padding:16px}
+  .ps ul{font-size:14px}
+  /* 사용 흐름: 옆으로 넘기기 */
+  .flow,.flow.three,.flow.phone{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin:0 -16px;padding:2px 16px 8px;scrollbar-width:none}
+  .flow::-webkit-scrollbar{display:none}
+  .flow .step{flex:0 0 80%;scroll-snap-align:center}
+  .flow.phone .step{flex:0 0 46%}
+  .swipe-hint{display:block;font-size:12px;color:var(--mute);font-weight:600;margin:-4px 0 10px}
+  .video-slot{border-radius:14px}
+  .pipe{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+  .pipe .node{min-width:0;padding:10px}
+  .principles{grid-template-columns:1fr}
+  .feat{padding:16px}
+  .feat h3{font-size:16px;padding-right:70px}
+  .feat.mine::after{top:14px;right:12px;font-size:10.5px}
+  table.t{font-size:13px}
+  table.t th,table.t td{padding:8px 10px}
+  .chart{padding:14px}
+  .trial>div{padding:12px 14px;font-size:13.8px}
+  .contrib{gap:8px}
+  .contrib .c{padding:12px 14px}
+  .next{padding:20px;border-radius:20px;gap:12px}
+  .next em{width:42px;height:42px;font-size:18px}
+  .js .rv{transform:translateY(10px);transition-duration:.35s}
+}
 @media print{
   header.hd,.toc,.next,.video-slot,.contact::before,.contact::after{display:none!important}
   body{background:#fff;font-size:12.5px}
@@ -593,7 +715,8 @@ table.t td.num{text-align:right;font-weight:800;color:var(--c);white-space:nowra
 
       <section class="card rv" id="tp-2">
         <div class="sec-h"><span class="no">02</span><h2>사용 흐름</h2><span class="hint">실제 화면 · 이미지를 누르면 크게 보입니다</span></div>
-        <div class="flow">
+        <div class="swipe-hint">옆으로 넘겨 보세요 →</div>
+<div class="flow">
           <div class="step"><div class="shot"><img src="img/tp/home.jpg" alt="홈 화면"></div><div class="cap"><b><i>1</i>문서 불러오기</b><span>PDF·JPG·PNG(20MB)를 끌어 놓거나 시연 문서를 골라 분석을 시작합니다. 처리 중에는 단계와 찾은 값(번호·발행처·총액)이 먼저 보입니다.</span></div></div>
           <div class="step"><div class="shot"><img src="img/tp/result.jpg" alt="결과 화면"></div><div class="cap"><b><i>2</i>분석 결과</b><span>원문과 한글 거래정보 표를 나란히 놓고, 검산 결과·쉬운 해설·부서별 할 일을 한 화면에서 확인합니다.</span></div></div>
           <div class="step"><div class="shot"><img src="img/tp/source_box.jpg" alt="원문 위치 표시"></div><div class="cap"><b><i>3</i>원문 위치 표시</b><span>표의 값을 누르면 원문의 같은 자리에 같은 색 네모가 그려져, AI가 어디서 읽었는지 바로 대조합니다.</span></div></div>
@@ -750,7 +873,8 @@ table.t td.num{text-align:right;font-weight:800;color:var(--c);white-space:nowra
 
       <section class="card rv" id="srk-2">
         <div class="sec-h"><span class="no">02</span><h2>사용 흐름</h2><span class="hint">실제 앱 화면 · 하단 메뉴: 원칙 생성 · 원칙 관리 · 종목 검색 · 시뮬레이션 · 설정</span></div>
-        <div class="flow phone">
+        <div class="swipe-hint">옆으로 넘겨 보세요 →</div>
+<div class="flow phone">
           <div class="step"><div class="shot tall contain"><img src="img/srk/1_extract.png" alt="추출"></div><div class="cap"><b><i>1</i>추출</b><span>“영업이익 500억원 이상” → 영업이익 ≥ 500억원 지표 생성</span></div></div>
           <div class="step"><div class="shot tall contain"><img src="img/srk/2_clarify.png" alt="되묻기"></div><div class="cap"><b><i>2</i>되묻기</b><span>기준이 애매하면 엄격·보통·느슨 선택지로 다시 물음</span></div></div>
           <div class="step"><div class="shot tall contain"><img src="img/srk/3_reject.png" alt="거절"></div><div class="cap"><b><i>3</i>거절</b><span>“뭐 사면 오를까요?” 같은 예측·추천은 정중히 거절</span></div></div>
@@ -895,7 +1019,8 @@ table.t td.num{text-align:right;font-weight:800;color:var(--c);white-space:nowra
 
       <section class="card rv" id="cg-2">
         <div class="sec-h"><span class="no">02</span><h2>사용 흐름</h2><span class="hint">고객 → 내부 프로세스 → 보험사 직원, 세 역할이 한 화면 상단에 이어짐</span></div>
-        <div class="flow three">
+        <div class="swipe-hint">옆으로 넘겨 보세요 →</div>
+<div class="flow three">
           <div class="step"><div class="shot"><img src="img/cg/home.jpg" alt="차량 손상 이미지 등록"></div><div class="cap"><b><i>1</i>청구 입력</b><span>고객이 이름·연락처·사고일자·사고 경위를 적고 사고 사진(최대 20장)을 올려 신청합니다.</span></div></div>
           <div class="step"><div class="shot"><img src="img/cg/analyzing.jpg" alt="이미지 분석 중"></div><div class="cap"><b><i>2</i>이미지 포렌식</b><span>TruFor → FUSED → Recapture가 사진마다 차례로 돌고, 지금 어떤 모델이 분석 중인지 보여 줍니다.</span></div></div>
           <div class="step"><div class="shot"><img src="img/cg/result.jpg" alt="분석 결과"></div><div class="cap"><b><i>3</i>결과 검토</b><span>모델별 탐지 신호와 임계값 비교로 “검토대상 / 정상추정”을 표시하고 청구건으로 저장합니다.</span></div></div>
@@ -999,6 +1124,14 @@ table.t td.num{text-align:right;font-weight:800;color:var(--c);white-space:nowra
   <footer>© 2026 한병준 · AI 서비스 개발 포트폴리오</footer>
 </div>
 
+<nav class="mnav">
+  <a class="home on" data-home><i>BJ</i>홈</a>
+  <a class="tp" data-go="tp"><i>01</i>Trade</a>
+  <a class="srk" data-go="srk"><i>02</i>Stock</a>
+  <a class="cg" data-go="cg"><i>03</i>Claim</a>
+  <a class="ct" data-scroll="contact"><i>@</i>연락</a>
+</nav>
+
 <div id="lb"><img alt=""><div></div></div>
 
 <script>
@@ -1007,7 +1140,8 @@ const views=[...document.querySelectorAll('.view')], PJ=['tp','srk','cg'];
 const hd=document.querySelector('header.hd');
 function show(id,scrollTo){
   views.forEach(v=>v.classList.toggle('on',v.id===id));
-  document.querySelectorAll('header.hd nav [data-go]').forEach(a=>a.classList.toggle('on',a.dataset.go===id));
+  document.querySelectorAll('header.hd nav [data-go], .mnav [data-go]').forEach(a=>a.classList.toggle('on',a.dataset.go===id));
+  document.querySelector('.mnav .home').classList.toggle('on',id==='home');
   if(scrollTo){requestAnimationFrame(()=>{const t=document.getElementById(scrollTo);if(t)window.scrollTo({top:t.getBoundingClientRect().top+scrollY-70,behavior:'smooth'})})}
   else window.scrollTo({top:0});
   history.replaceState(null,'',id==='home'?(scrollTo?'#'+scrollTo:location.pathname):'#'+id);
