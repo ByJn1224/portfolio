@@ -18,9 +18,9 @@
   --shadow:0 1px 2px rgba(15,23,42,.04),0 10px 30px rgba(15,23,42,.06);
   --warn:#b45309;--red:#be123c;
 }
-.tp{--c:#4f46e5;--c2:#06b6d4;--cs:#eef2ff;--cd:#1e1b4b}
-.srk{--c:#ea580c;--c2:#f59e0b;--cs:#fff7ed;--cd:#431407}
-.cg{--c:#db2777;--c2:#7c3aed;--cs:#fdf2f8;--cd:#3b0a2a}
+.tp{--c:#4356b8;--c2:#7286d6;--cs:#f2f4fb;--cd:#232c5c}
+.srk{--c:#b0612b;--c2:#cf9563;--cs:#faf4ee;--cd:#4a2a14}
+.cg{--c:#94416c;--c2:#b97b9b;--cs:#f8f1f5;--cd:#3d1a2c}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:Pretendard,-apple-system,"Malgun Gothic",sans-serif;font-size:15.5px;line-height:1.7;word-break:keep-all;-webkit-font-smoothing:antialiased}
@@ -506,6 +506,86 @@ table.t td.num{text-align:right;font-weight:800;color:var(--c);white-space:nowra
   .next em{width:42px;height:42px;font-size:18px}
   .js .rv{transform:translateY(10px);transition-duration:.35s}
 }
+
+/* ================= 버전 2: 장식 줄이고 차분하게 ================= */
+:root{--brand:#1f2937;--acc:#4356b8}
+.grad{background:none;color:var(--acc);-webkit-text-fill-color:currentColor}
+.intro h1 .grad{color:var(--ink);background:linear-gradient(transparent 64%,#dfe4f7 64%)}
+.intro::before,.intro::after{display:none}
+.intro{border-bottom:1px solid var(--line);padding:64px 0 56px}
+.logo .mk{background:#1f2937;box-shadow:none;border-radius:9px}
+.badge{box-shadow:none}
+.photo{max-width:300px}
+.photo .frame{border:1px solid var(--line);border-radius:18px;box-shadow:0 8px 24px rgba(15,23,42,.08);background:#f3f4f6}
+.facts{margin-top:28px}
+.facts .row{box-shadow:none;border-radius:16px}
+.facts .stat{padding:18px 18px}
+.facts .stat b{font-size:16.5px;letter-spacing:-.01em;color:var(--ink);margin-bottom:2px}
+.facts .stat em{color:var(--acc)}
+.kicker{color:var(--acc)}
+.str{box-shadow:none}
+.str .ic{background:#f3f2ef!important}
+.show{box-shadow:none}
+.show:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(15,23,42,.08)}
+.show .vis{background:var(--cs);border-left:1px solid var(--line)}
+.show:nth-child(even) .vis{border-left:0;border-right:1px solid var(--line)}
+.show .vis::before{display:none}
+.browser{transform:none;box-shadow:0 10px 28px rgba(15,23,42,.12);border:1px solid var(--line)}
+.show:hover .browser{transform:none}
+.pmock{background:#1f2937;box-shadow:0 10px 24px rgba(15,23,42,.18)}
+.pmock:nth-child(1),.pmock:nth-child(3),.show:hover .pmock:nth-child(1),.show:hover .pmock:nth-child(3){transform:translateY(8px)}
+.show .ks div{background:#fafaf8;border:1px solid var(--line)}
+.panel{box-shadow:none}
+.jr::before{background:var(--line);opacity:1}
+.ji::before{border-width:2px}
+.skg.ai .tag,.skg.sv .tag,.skg.fe .tag{background:#f6f5f2;border-color:var(--line);color:#334155}
+.contact{background:#1f2937}
+.contact::before,.contact::after{display:none}
+.contact .kicker{color:#a5b4fc!important}
+.contact+footer{background:#1f2937}
+.lk i{background:rgba(255,255,255,.12)!important}
+header.hd nav .pj i,.toc .sw a i{background:var(--c)}
+/* 프로젝트 상세: 밝은 바탕 */
+.phero{background:var(--cs);color:var(--ink);border-bottom:1px solid var(--line)}
+.phero::before{display:none}
+.back{color:var(--sub)}
+.back:hover{color:var(--ink)}
+.phero .eye{color:var(--c)}
+.phero .sub{color:#334155}
+.phero .meta div{background:#fff;border-color:var(--line)}
+.phero .meta small{color:var(--mute);opacity:1}
+.phero .ks div{border:1px solid var(--line)}
+.phero .gh a{background:var(--c);border-color:var(--c)}
+.phero .gh a:hover{background:var(--cd)}
+.phero .browser{transform:none}
+.sec-h .no{background:var(--c);box-shadow:none;border-radius:10px}
+.card{box-shadow:none}
+.feat.mine{background:#fff;border-color:color-mix(in srgb,var(--c) 30%,#fff)}
+.feat.mine::after{background:var(--c);content:"내 작업"}
+.pipe .node.model{background:var(--cs)}
+.trial::after{background:var(--c)}
+.video-slot{background:#1f2937}
+.video-slot .ph .play{background:var(--c);box-shadow:none}
+.next{background:var(--cs);color:var(--ink);border:1px solid var(--line)}
+.next small{color:var(--c);opacity:1}
+.next span{color:var(--sub);opacity:1}
+.next em{background:var(--c);color:#fff}
+
+@media (max-width:700px){
+  .intro{padding:24px 0 30px}
+  .photo{max-width:170px}
+  .facts .row{display:grid;grid-template-columns:1fr 1fr;overflow:visible}
+  .facts .stat{padding:12px 13px;border-bottom:1px solid var(--line)}
+  .facts .stat:nth-child(odd){border-right:1px solid var(--line)}
+  .facts .stat:nth-child(even){border-right:0}
+  .facts .stat:last-child{grid-column:1/-1;border-bottom:0;border-right:0}
+  .facts .stat b{font-size:14.5px}
+  .facts .stat span{font-size:11.5px}
+  .mnav a.tp i,.mnav a.srk i,.mnav a.cg i{background:var(--c)}
+  .mnav a.home i{background:#1f2937}
+  .show .vis{border:0;border-bottom:1px solid var(--line)}
+  .show:nth-child(even) .vis{border:0;border-bottom:1px solid var(--line)}
+}
 @media print{
   header.hd,.toc,.next,.video-slot,.contact::before,.contact::after{display:none!important}
   body{background:#fff;font-size:12.5px}
@@ -547,22 +627,18 @@ table.t td.num{text-align:right;font-weight:800;color:var(--c);white-space:nowra
         </div>
       </div>
       <div class="photo">
-        <div class="ring"></div>
-        <div class="frame"><img src="img/profile.jpg" alt="한병준 사진"></div>
-        <div class="chip a"><i>🧭</i><div>TradePilot PM<small>팀 3인 · 커밋 120개</small></div></div>
-        <div class="chip b"><i>📈</i><div>자산운용사 재무 인턴<small>투자자산운용사 · 신용분석사</small></div></div>
-        <div class="chip c"><i>🧠</i><div>LLM · VLM 파인튜닝<small>QLoRA · 4bit 서빙</small></div></div>
+                <div class="frame"><img src="img/profile.jpg" alt="한병준 사진"></div>
       </div>
     </div>
   </section>
 
-  <section class="stats wrap rv">
+  <section class="stats facts wrap rv">
     <div class="row">
-      <div class="stat"><em>PROJECTS</em><b class="grad">3개</b><span>문서 AI · LLM 앱 · 이미지 포렌식</span></div>
-      <div class="stat tp"><em>TRADEPILOT</em><b style="color:var(--c)">98.4%</b><span>처음 보는 양식 추출 정확도</span></div>
-      <div class="stat srk"><em>STOCKRULEKEEPER</em><b style="color:var(--c)">91.7%</b><span>말 → 투자 원칙 변환</span></div>
-      <div class="stat cg"><em>CLAIMGUARD</em><b style="color:var(--c)">0.961</b><span>조작 탐지 F1 (0.711에서)</span></div>
-      <div class="stat"><em>CERTIFICATES</em><b>4개</b><span>금융 · 경제 자격</span></div>
+      <div class="stat"><em>희망 직무</em><b>AI 서비스 개발 · 기획</b><span>모델 학습부터 서비스 화면까지</span></div>
+      <div class="stat"><em>교육</em><b>동국대 DAIVE 1기</b><span>AI 머신러닝 부트캠프 · 2026.07 ~ 12</span></div>
+      <div class="stat"><em>경력</em><b>재무관리부 인턴</b><span>한국투자리얼에셋운용 · 2025.07 ~ 08</span></div>
+      <div class="stat"><em>프로젝트</em><b>3건 · 모두 PM</b><span>문서 AI · LLM 앱 · 이미지 포렌식</span></div>
+      <div class="stat"><em>자격</em><b>투자자산운용사 외 3개</b><span>신용분석사 · 재경관리사 · TESAT S급</span></div>
     </div>
   </section>
 
@@ -573,7 +649,7 @@ table.t td.num{text-align:right;font-weight:800;color:var(--c);white-space:nowra
       <div>
         <p>경영학 전공과 금융 자격증(투자자산운용사·신용분석사·재경관리사), 그리고 <b>자산운용사 재무관리부 인턴</b>에서 비용 심사·세금계산서 발급·시재 마감을 직접 해 본 경험으로 <b>실무 문서와 숫자가 어떻게 흘러가는지</b> 압니다. 이 눈으로 보험 심사·주식 투자·무역 서류처럼 <b>실무자가 실제로 막히는 지점</b>을 AI 서비스로 풀어 왔습니다.</p>
         <p>DAIVE 과정의 세 프로젝트에서 모델을 학습시키는 데 그치지 않고, <b>모델 연동 · 판정 로직 · 데이터 호출 구조 · 화면</b>까지 직접 만들어 서비스가 처음부터 끝까지 돌아가게 했습니다.</p>
-        <p>마지막 프로젝트 TradePilot에서는 <b>PM</b>으로 기획서·개발 일정·결과보고서를 총괄하면서, 화면과 문서 보관함·원문 위치 표시·무역 용어집을 직접 구현했습니다.</p>
+        <p>세 프로젝트 모두 <b>PM</b>으로 일정과 역할 분담을 관리했고, 마지막 프로젝트 TradePilot에서는 기획서·개발 일정·결과보고서를 총괄하면서 화면과 문서 보관함·원문 위치 표시·무역 용어집을 직접 구현했습니다.</p>
       </div>
       <div class="strs">
         <div class="str"><div class="ic">🧩</div><div><h4>서비스 끝까지 연결</h4><p>모델 출력 → 검증 → 저장 → 화면까지 이어지는 구조를 직접 설계하고 구현합니다.</p></div></div>
@@ -606,7 +682,7 @@ table.t td.num{text-align:right;font-weight:800;color:var(--c);white-space:nowra
           <div class="num">02 · LLM · MOBILE APP</div>
           <h3>StockRuleKeeper</h3>
           <p class="one">평소 쓰는 말 한 문장을 20개 지표의 투자 원칙으로 바꾸고, 종목이 원칙을 지켰는지 판정 · 시뮬레이션해 주는 모바일 앱</p>
-          <div class="role"><span>데이터 호출 구조</span><span>학습 데이터 병합</span><span>UI · 백엔드</span><span>최종 발표</span><span class="g">팀 4인 · 2026.11</span></div>
+          <div class="role"><span>PM</span><span>데이터 호출 구조</span><span>학습 데이터 병합</span><span>UI · 백엔드</span><span>최종 발표</span><span class="g">팀 4인 · 2026.11</span></div>
           <div class="ks"><div><b>91.7%</b><span>말 → 원칙 변환 (264문항)</span></div><div><b>20개</b><span>코드로 판정하는 지표</span></div><div><b>19개</b><span>실사용 테스트로 고친 UI</span></div></div>
           <div class="more">케이스 스터디 보기</div>
         </div>
@@ -617,7 +693,7 @@ table.t td.num{text-align:right;font-weight:800;color:var(--c);white-space:nowra
           <div class="num">03 · COMPUTER VISION · FORENSICS</div>
           <h3>ClaimGuard Vision</h3>
           <p class="one">자동차보험 사고 사진의 편집 · AI 인페인팅 · 화면 재촬영 흔적을 세 모델로 분석해, 담당자가 먼저 볼 청구건과 판단 근거를 주는 심사 지원 시스템</p>
-          <div class="role"><span>모델 연동</span><span>판정 로직</span><span>심사 UI</span><span>FUSED 학습</span><span class="g">2026.09</span></div>
+          <div class="role"><span>PM</span><span>모델 연동</span><span>판정 로직</span><span>심사 UI</span><span>FUSED 학습</span><span class="g">2026.09</span></div>
           <div class="ks"><div><b>0.961</b><span>FUSED 탐지 F1 (0.711에서)</span></div><div><b>0.818</b><span>조작 위치 F1 (0.314에서)</span></div><div><b>3개</b><span>포렌식 모델 순차 분석</span></div></div>
           <div class="more">케이스 스터디 보기</div>
         </div>
@@ -635,8 +711,8 @@ table.t td.num{text-align:right;font-weight:800;color:var(--c);white-space:nowra
         <div class="jr">
           <div class="ji gray"><div class="d">2025.07 ~ 08</div><b>한국투자리얼에셋운용 · 재무관리부 인턴</b><span>지출결의서 비용 심사와 ERP 계정 처리, SPC 세금계산서 발급, 시재 마감(ERP 잔액 ↔ 은행 잔고 대조), 고유재산 투자자산 현황 관리 지원</span></div>
           <div class="ji gray"><div class="d">2026.07 ~</div><b>데이터 분석 · 머신러닝</b><span>Python · SQLite · Pandas 정제와 시각화, 교차검증과 정형 데이터 모델링</span></div>
-          <div class="ji cg"><div class="d">2026.09</div><b>딥러닝 · 컴퓨터 비전</b><span>PyTorch CNN, YOLO → <a data-go="cg">ClaimGuard Vision</a>: 포렌식 모델 3개 연동, FUSED 파인튜닝, 심사 UI</span></div>
-          <div class="ji srk"><div class="d">2026.11 초</div><b>NLP · LLM 응용</b><span>LSTM·Attention, RAG·LangChain·LangGraph, QLoRA → <a data-go="srk">StockRuleKeeper</a>: 말→원칙 변환 모델 연결, 데이터 호출 구조</span></div>
+          <div class="ji cg"><div class="d">2026.09</div><b>딥러닝 · 컴퓨터 비전</b><span>PyTorch CNN, YOLO → <a data-go="cg">ClaimGuard Vision</a>: PM, 포렌식 모델 3개 연동, FUSED 파인튜닝, 심사 UI</span></div>
+          <div class="ji srk"><div class="d">2026.11 초</div><b>NLP · LLM 응용</b><span>LSTM·Attention, RAG·LangChain·LangGraph, QLoRA → <a data-go="srk">StockRuleKeeper</a>: PM, 말→원칙 변환 모델 연결, 데이터 호출 구조</span></div>
           <div class="ji tp"><div class="d">2026.11 ~ 12</div><b>최종 프로젝트 · MLOps</b><span>VLM·LLM 파인튜닝, FastAPI·Docker 배포, MCP → <a data-go="tp">TradePilot</a>: PM, 화면 · 보관함 · 원문 위치 표시 · 용어집</span></div>
         </div>
         <h3 style="margin-top:26px">🎓 교육</h3>
@@ -846,7 +922,7 @@ table.t td.num{text-align:right;font-weight:800;color:var(--c);white-space:nowra
       <div class="eye">PROJECT 02 · LLM · MOBILE APP</div>
       <h1>StockRuleKeeper</h1>
       <p class="sub"><b>“영업이익 500억원 이상인 회사만 보고 싶어요.”</b> 이 한 문장을 20개 지표의 투자 원칙(수치)으로 바꾸고, 종목마다 원칙을 몇 개 지켰는지 판정서로 보여 주며, 기준을 바꾸면 결과가 어떻게 달라지는지 과거 데이터로 시뮬레이션하는 앱. 종목 추천·주가 예측은 하지 않습니다.</p>
-      <div class="meta"><div><small>과정</small>DAIVE LLM 프로젝트</div><div><small>팀</small>4인</div><div><small>기간</small>2026.11.03 ~ 11.14</div><div><small>내 역할</small>데이터 호출 · UI/백엔드</div></div>
+      <div class="meta"><div><small>과정</small>DAIVE LLM 프로젝트</div><div><small>팀</small>4인</div><div><small>기간</small>2026.11.03 ~ 11.14</div><div><small>내 역할</small>PM · 데이터 호출 · UI/백엔드</div></div>
       <div class="ks"><div><b>91.7%</b><span>말→원칙 변환 (264문항)</span></div><div><b>20개</b><span>코드로 판정하는 지표</span></div><div><b>19개</b><span>직접 고친 UI 항목</span></div></div>
       <div class="gh"><a href="https://github.com/Miita212/StockRuleKeeper" target="_blank" rel="noopener">GitHub ↗</a><a href="https://github.com/ByJn1224/stockrulekeeper-assets" target="_blank" rel="noopener">화면 자료 ↗</a></div>
     </div>
@@ -960,9 +1036,10 @@ table.t td.num{text-align:right;font-weight:800;color:var(--c);white-space:nowra
       </section>
 
       <section class="card rv" id="srk-7">
-        <div class="sec-h"><span class="no">07</span><h2>나의 기여</h2><span class="hint">데이터 호출 구조 · 학습 데이터 병합 · UI와 백엔드 수정</span></div>
+        <div class="sec-h"><span class="no">07</span><h2>나의 기여</h2><span class="hint">PM · 데이터 호출 구조 · 학습 데이터 병합 · UI와 백엔드 수정</span></div>
         <div class="contrib">
-          <div class="c"><b>데이터 준비</b><span>지표 20개 마스터(정의·허용 부등호), 되묻기 정책과 선택지, 초기 학습 데이터 작성</span></div>
+          <div class="c"><b>PM · 진행 관리</b><span>팀 일정과 역할 분담, 진행 상황 관리, 최종 발표</span></div>
+      <div class="c"><b>데이터 준비</b><span>지표 20개 마스터(정의·허용 부등호), 되묻기 정책과 선택지, 초기 학습 데이터 작성</span></div>
           <div class="c"><b>학습 데이터 병합 · 명세</b><span>팀원 데이터 병합과 입력 단위 분할, 파인튜닝 설정 명세, 어댑터를 Ollama 모델로 바꿔 끼우는 스크립트</span></div>
           <div class="c"><b>백엔드 데이터 호출 구조</b><span>FastAPI + SQLite 서버·React 화면·가상 주식앱을 한 구조로 묶고, 한투·DART 호출을 4차례 개선</span></div>
           <div class="c"><b>LLM 연결 · 최종 모델 교체</b><span>변환은 파인튜닝 Qwen3-8B, 리포트는 Haiku로 역할 분리, 최종 fixed-6 8B 교체 후 앱에서 직접 동작 확인</span></div>
@@ -992,7 +1069,7 @@ table.t td.num{text-align:right;font-weight:800;color:var(--c);white-space:nowra
       <div class="eye">PROJECT 03 · IMAGE FORENSICS · 3-MODEL PIPELINE</div>
       <h1>ClaimGuard Vision</h1>
       <p class="sub">자동차보험 사고 사진의 <b>일반 편집 · AI 인페인팅 · 화면 재촬영</b> 흔적을 세 개의 포렌식 모델로 차례로 분석하고, 보험사 담당자가 <b>먼저 검토할 청구건과 판단 근거</b>(모델별 점수, 의심 영역 Heatmap)를 제공하는 심사 지원 시스템. 보험사기 확정 판정이 아니라 사람의 검토를 돕는 도구입니다.</p>
-      <div class="meta"><div><small>과정</small>DAIVE CV 프로젝트</div><div><small>기간</small>2026.09</div><div><small>내 역할</small>모델 연동 · 판정 로직 · 심사 UI · FUSED 학습</div></div>
+      <div class="meta"><div><small>과정</small>DAIVE CV 프로젝트</div><div><small>기간</small>2026.09</div><div><small>내 역할</small>PM · 모델 연동 · 판정 로직 · 심사 UI</div></div>
       <div class="ks"><div><b>0.961</b><span>FUSED 탐지 F1 (0.711에서)</span></div><div><b>0.818</b><span>조작 위치 F1 (0.314에서)</span></div><div><b>501세트</b><span>자체 파인튜닝 데이터</span></div></div>
       <div class="gh"><a href="https://github.com/ByJn1224/claimguard-Vision" target="_blank" rel="noopener">GitHub ↗</a></div>
     </div>
@@ -1108,9 +1185,10 @@ table.t td.num{text-align:right;font-weight:800;color:var(--c);white-space:nowra
       </section>
 
       <section class="card rv" id="cg-7">
-        <div class="sec-h"><span class="no">07</span><h2>나의 기여</h2><span class="hint">모델 연동 · 판정 로직 · 심사 UI</span></div>
+        <div class="sec-h"><span class="no">07</span><h2>나의 기여</h2><span class="hint">PM · 모델 연동 · 판정 로직 · 심사 UI</span></div>
         <div class="contrib">
-          <div class="c"><b>모델 연동</b><span>JSON 입출력 계약 통일, 모델별 독립 환경 + 상주 서버로 순차 실행하는 게이트웨이</span></div>
+          <div class="c"><b>PM · 진행 관리</b><span>팀 일정과 역할 분담, 진행 상황 관리</span></div>
+      <div class="c"><b>모델 연동</b><span>JSON 입출력 계약 통일, 모델별 독립 환경 + 상주 서버로 순차 실행하는 게이트웨이</span></div>
           <div class="c"><b>판정 · 안정성</b><span>임계값 분기, STRICT 모드·INCOMPLETE, 업로드 검증, 모델당 180초 제한</span></div>
           <div class="c"><b>ROI 임계값</b><span>검토비용·예상손실률·평균 청구액으로 총비용이 가장 낮은 임계값을 찾는 화면</span></div>
           <div class="c"><b>심사 UI</b><span>고객 접수 → 분석 → 결과 → 청구 심사·상세·승인/반송까지 세 역할 화면</span></div>
