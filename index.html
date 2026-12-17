@@ -3,6 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://byjn1224.github.io/portfolio/">
+<meta property="og:title" content="한병준 | AI 서비스 개발 포트폴리오">
+<meta property="og:description" content="모델에서 멈추지 않고, 끝까지 쓰이는 서비스를 만듭니다. TradePilot · StockRuleKeeper · ClaimGuard Vision">
+<meta property="og:image" content="https://byjn1224.github.io/portfolio/img/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <title>한병준 | AI 서비스 개발 포트폴리오</title>
 <meta name="description" content="한병준 — 모델에서 멈추지 않고 끝까지 쓰이는 AI 서비스를 만듭니다. TradePilot · StockRuleKeeper · ClaimGuard Vision">
 <style>
@@ -586,14 +594,38 @@ header.hd nav .pj i,.toc .sw a i{background:var(--c)}
   .show .vis{border:0;border-bottom:1px solid var(--line)}
   .show:nth-child(even) .vis{border:0;border-bottom:1px solid var(--line)}
 }
+
+/* ================= 버전 3: 보강 ================= */
+.aiway{margin-top:30px;padding:22px 24px;border:1px solid var(--line);border-radius:16px;background:#fff}
+.aiway h3{font-size:17px;margin:0 0 6px}
+.aw-lead{color:var(--sub);margin:0 0 16px;font-size:14.5px}
+.aw{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.aw>div{background:#f7f7f5;border-radius:12px;padding:14px 16px}
+.aw em{display:block;font-style:normal;font-size:12px;color:var(--acc);font-weight:700}
+.aw b{display:block;margin:4px 0;font-size:15px}
+.aw span{display:block;font-size:13.5px;color:var(--sub);line-height:1.6}
+.todo{margin-top:16px;padding:14px 18px;border-radius:12px;background:#f7f7f5;border:1px dashed #d6d3cc}
+.todo b{font-size:14px}
+.todo ul{margin:6px 0 0;padding-left:18px;font-size:14px;color:var(--sub);line-height:1.75}
+i.d{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--c);margin-left:5px;vertical-align:middle}
+.tag i.d+i.d{margin-left:3px}
+.sklg{font-size:12.5px;color:var(--sub);margin:-4px 0 12px}
+.sklg i.d{margin:0 4px 0 8px}.sklg i.d:first-child{margin-left:0}
+@media(min-width:1180px){.facts .row{grid-template-columns:repeat(5,auto)}.facts .stat{padding:18px 16px}.facts .stat span{white-space:nowrap}}
+@media(max-width:700px){.aw{grid-template-columns:1fr}.aiway{padding:18px}.btns a[href$=".pdf"]{grid-column:1/-1}}
+@page{size:A4;margin:10mm}
 @media print{
   header.hd,.toc,.next,.video-slot,.contact::before,.contact::after{display:none!important}
   body{background:#fff;font-size:12.5px}
   .view{display:block!important;page-break-after:always}
-  .js .rv{opacity:1;transform:none}
+  .js .rv{opacity:1!important;transform:none!important;transition:none!important}
+  .view,.view.on{animation:none!important}
+  a[href$=".pdf"],.mnav{display:none!important}
   .pbody{grid-template-columns:1fr}
   .flow.phone{grid-template-columns:repeat(3,1fr)}
-  .card,.feat,.step,.chart,.trial,.show{box-shadow:none;break-inside:avoid}
+  .card{box-shadow:none}
+  .feat,.step,.chart,.trial,.show,.todo,.c,.results table,.pipe,.sec-h{box-shadow:none;break-inside:avoid}
+  .sec-h{break-after:avoid}
   .phero,.show .vis,.contact{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
 </style>
@@ -624,6 +656,7 @@ header.hd nav .pj i,.toc .sw a i{background:var(--c)}
           <a class="btn pri" data-scroll="work">프로젝트 보기 ↓</a>
           <a class="btn" href="https://github.com/ByJn1224" target="_blank" rel="noopener">GitHub</a>
           <a class="btn" href="mailto:khanbj1997@gmail.com">이메일 보내기</a>
+          <a class="btn" href="hanbyungjun_portfolio.pdf" target="_blank" rel="noopener">PDF로 보기</a>
         </div>
       </div>
       <div class="photo">
@@ -637,7 +670,7 @@ header.hd nav .pj i,.toc .sw a i{background:var(--c)}
       <div class="stat"><em>희망 직무</em><b>AI 서비스 개발 · 기획</b><span>모델 학습부터 서비스 화면까지</span></div>
       <div class="stat"><em>교육</em><b>동국대 DAIVE 1기</b><span>AI 머신러닝 부트캠프 · 2026.07 ~ 12</span></div>
       <div class="stat"><em>경력</em><b>재무관리부 인턴</b><span>한국투자리얼에셋운용 · 2025.07 ~ 08</span></div>
-      <div class="stat"><em>프로젝트</em><b>3건 · 모두 PM</b><span>문서 AI · LLM 앱 · 이미지 포렌식</span></div>
+      <div class="stat"><em>프로젝트</em><b>팀 프로젝트 3건</b><span>문서 AI · LLM 앱 · 이미지 포렌식</span></div>
       <div class="stat"><em>자격</em><b>투자자산운용사 외 3개</b><span>신용분석사 · 재경관리사 · TESAT S급</span></div>
     </div>
   </section>
@@ -649,12 +682,21 @@ header.hd nav .pj i,.toc .sw a i{background:var(--c)}
       <div>
         <p>경영학 전공과 금융 자격증(투자자산운용사·신용분석사·재경관리사), 그리고 <b>자산운용사 재무관리부 인턴</b>에서 비용 심사·세금계산서 발급·시재 마감을 직접 해 본 경험으로 <b>실무 문서와 숫자가 어떻게 흘러가는지</b> 압니다. 이 눈으로 보험 심사·주식 투자·무역 서류처럼 <b>실무자가 실제로 막히는 지점</b>을 AI 서비스로 풀어 왔습니다.</p>
         <p>DAIVE 과정의 세 프로젝트에서 모델을 학습시키는 데 그치지 않고, <b>모델 연동 · 판정 로직 · 데이터 호출 구조 · 화면</b>까지 직접 만들어 서비스가 처음부터 끝까지 돌아가게 했습니다.</p>
-        <p>세 프로젝트 모두 <b>PM</b>으로 일정과 역할 분담을 관리했고, 마지막 프로젝트 TradePilot에서는 기획서·개발 일정·결과보고서를 총괄하면서 화면과 문서 보관함·원문 위치 표시·무역 용어집을 직접 구현했습니다.</p>
+        <p>마지막 프로젝트 TradePilot에서는 <b>PM</b>으로 기획서·개발 일정·결과보고서를 총괄하면서, 화면과 문서 보관함·원문 위치 표시·무역 용어집을 직접 구현했습니다.</p>
       </div>
       <div class="strs">
         <div class="str"><div class="ic">🧩</div><div><h4>서비스 끝까지 연결</h4><p>모델 출력 → 검증 → 저장 → 화면까지 이어지는 구조를 직접 설계하고 구현합니다.</p></div></div>
         <div class="str"><div class="ic">🔢</div><div><h4>숫자는 코드가 책임</h4><p>금액·판정·임계값처럼 틀리면 안 되는 값은 LLM이 아니라 코드로 계산하고 검산합니다.</p></div></div>
         <div class="str"><div class="ic">🧪</div><div><h4>직접 써 보고 고치기</h4><p>앱에 실제로 입력하며 문제를 찾고, 고친 내용과 근거를 문서로 남깁니다.</p></div></div>
+      </div>
+    </div>
+    <div class="aiway">
+      <h3>AI 코딩 도구와 일하는 방식</h3>
+      <p class="aw-lead">코드와 문서 초안은 AI 코딩 도구(Claude Code)로 빠르게 만들고, 무엇을 만들지와 결과가 맞는지는 제가 정하고 확인합니다.</p>
+      <div class="aw">
+        <div><em>AI에게 맡긴 것</em><b>코드 · 문서 초안</b><span>구현 초안, 테스트 코드, 작업 기록 정리</span></div>
+        <div><em>제가 정한 것</em><b>범위 · 기준 · 채택 여부</b><span>“숫자는 코드가 검산”, “메일은 사람이 보고 전송”처럼 모델에 맡기지 않을 일을 먼저 정합니다</span></div>
+        <div><em>확인한 방법</em><b>실제 모델 · 실제 화면</b><span>금액 오류 시험 문서 52건, 학습에 쓰지 않은 양식 100건 평가, 앱 실사용 테스트로 UI 19개 수정</span></div>
       </div>
     </div>
   </section>
@@ -672,7 +714,7 @@ header.hd nav .pj i,.toc .sw a i{background:var(--c)}
           <h3>TradePilot</h3>
           <p class="one">영문 송장·발주서를 올리면 거래정보를 추출하고, 금액을 코드로 검산하고, 쉬운 한글 해설과 부서별 할 일을 만들어 주는 사내 설치형 무역서류 AI</p>
           <div class="role"><span>PM</span><span>Frontend</span><span>문서 보관함</span><span>무역 용어집</span><span class="g">팀 3인 · 2026.11 ~ 12</span></div>
-          <div class="ks"><div><b>98.4%</b><span>처음 보는 양식 추출 정확도</span></div><div><b>52/52</b><span>금액 오류 탐지</span></div><div><b>11.2초</b><span>문서 1건 평균 처리</span></div></div>
+          <div class="ks"><div><b>98.4%</b><span>처음 보는 양식 추출 정확도 (학습 전 80.5%)</span></div><div><b>52/52</b><span>금액 오류 탐지</span></div><div><b>11.2초</b><span>문서 1건 평균 처리</span></div></div>
           <div class="more">케이스 스터디 보기</div>
         </div>
         <div class="vis"><div class="browser"><div class="bar"><i></i><i></i><i></i></div><img src="img/tp/result.jpg" alt="TradePilot 결과 화면"></div></div>
@@ -683,10 +725,10 @@ header.hd nav .pj i,.toc .sw a i{background:var(--c)}
           <h3>StockRuleKeeper</h3>
           <p class="one">평소 쓰는 말 한 문장을 20개 지표의 투자 원칙으로 바꾸고, 종목이 원칙을 지켰는지 판정 · 시뮬레이션해 주는 모바일 앱</p>
           <div class="role"><span>PM</span><span>데이터 호출 구조</span><span>학습 데이터 병합</span><span>UI · 백엔드</span><span>최종 발표</span><span class="g">팀 4인 · 2026.11</span></div>
-          <div class="ks"><div><b>91.7%</b><span>말 → 원칙 변환 (264문항)</span></div><div><b>20개</b><span>코드로 판정하는 지표</span></div><div><b>19개</b><span>실사용 테스트로 고친 UI</span></div></div>
+          <div class="ks"><div><b>91.7%</b><span>말 → 원칙 변환 264문항 (이전 모델 87.1%)</span></div><div><b>20개</b><span>코드로 판정하는 지표</span></div><div><b>19개</b><span>실사용 테스트로 고친 UI</span></div></div>
           <div class="more">케이스 스터디 보기</div>
         </div>
-        <div class="vis"><div class="pmocks"><div class="pmock"><img src="img/srk/1_extract.png" alt=""></div><div class="pmock"><img src="img/srk/4_verdict.png" alt="StockRuleKeeper 판정서"></div><div class="pmock"><img src="img/srk/6_report.png" alt=""></div></div></div>
+        <div class="vis"><div class="pmocks"><div class="pmock"><img src="img/srk/1_extract.png" alt="StockRuleKeeper 원칙 추출 화면"></div><div class="pmock"><img src="img/srk/4_verdict.png" alt="StockRuleKeeper 판정서"></div><div class="pmock"><img src="img/srk/6_report.png" alt="StockRuleKeeper 리포트 화면"></div></div></div>
       </article>
       <article class="show cg rv" data-go="cg">
         <div class="txt">
@@ -723,9 +765,10 @@ header.hd nav .pj i,.toc .sw a i{background:var(--c)}
       </div>
       <div class="panel">
         <h3>🛠️ 기술</h3>
-        <div class="skg ai"><h4>AI · 모델</h4><span class="tag">PyTorch</span><span class="tag">Hugging Face</span><span class="tag">LLM / VLM</span><span class="tag">QLoRA 파인튜닝</span><span class="tag">RAG</span><span class="tag">LangChain · LangGraph</span><span class="tag">YOLO</span><span class="tag">Ollama</span></div>
-        <div class="skg sv"><h4>서비스 · 백엔드</h4><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">SQLite</span><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">MLOps · 모델 배포</span><span class="tag">MCP</span><span class="tag">Pandas</span></div>
-        <div class="skg fe"><h4>화면</h4><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Vite</span><span class="tag">Streamlit</span></div>
+        <p class="sklg"><i class="d tp"></i>TradePilot <i class="d srk"></i>StockRuleKeeper <i class="d cg"></i>ClaimGuard · 점은 실제로 쓴 프로젝트, 없는 것은 과정에서 배운 기술</p>
+        <div class="skg ai"><h4>AI · 모델</h4><span class="tag">PyTorch<i class="d tp"></i><i class="d srk"></i><i class="d cg"></i></span><span class="tag">Hugging Face<i class="d tp"></i><i class="d srk"></i></span><span class="tag">LLM / VLM<i class="d tp"></i><i class="d srk"></i></span><span class="tag">QLoRA 파인튜닝<i class="d tp"></i><i class="d srk"></i></span><span class="tag">RAG<i class="d tp"></i></span><span class="tag">LangChain · LangGraph</span><span class="tag">YOLO</span><span class="tag">Ollama<i class="d srk"></i></span></div>
+        <div class="skg sv"><h4>서비스 · 백엔드</h4><span class="tag">Python<i class="d tp"></i><i class="d srk"></i><i class="d cg"></i></span><span class="tag">FastAPI<i class="d tp"></i><i class="d srk"></i></span><span class="tag">SQLite<i class="d tp"></i><i class="d srk"></i></span><span class="tag">Docker<i class="d tp"></i></span><span class="tag">Kubernetes</span><span class="tag">MLOps · 모델 배포<i class="d tp"></i></span><span class="tag">MCP<i class="d tp"></i></span><span class="tag">Pandas</span></div>
+        <div class="skg fe"><h4>화면</h4><span class="tag">React<i class="d tp"></i><i class="d srk"></i></span><span class="tag">TypeScript<i class="d srk"></i></span><span class="tag">Vite<i class="d tp"></i><i class="d srk"></i></span><span class="tag">Streamlit<i class="d cg"></i></span></div>
         <h3 style="margin-top:24px">🏅 자격증</h3>
         <div class="certs">
           <div class="cert"><b>투자자산운용사</b><span>금융투자협회 · 2024.06</span></div>
@@ -751,7 +794,7 @@ header.hd nav .pj i,.toc .sw a i{background:var(--c)}
       </div>
     </div>
   </section>
-  <footer>© 2026 한병준 · AI 서비스 개발 포트폴리오</footer>
+  <footer>© 2026 한병준 · AI 서비스 개발 포트폴리오 · 2026.12 갱신</footer>
 </div>
 
 <!-- ============================ TradePilot ============================ -->
@@ -764,9 +807,9 @@ header.hd nav .pj i,.toc .sw a i{background:var(--c)}
       <p class="sub">해외 거래처의 영문 송장(Invoice)·발주서(PO)를 올리면 <b>핵심 거래정보를 추출하고, 금액을 코드로 검산하고, 쉬운 한글 해설과 부서별 할 일</b>을 만들어 주는 무역서류 AI. 영업 기밀이 담긴 문서라 외부 API 없이 사내 GPU 한 장에서 돕니다.</p>
       <div class="meta"><div><small>과정</small>DAIVE 최종 프로젝트</div><div><small>팀</small>Eye2Text 3인</div><div><small>기간</small>2026.11.26 ~ 12.17</div><div><small>내 역할</small>PM · Frontend</div></div>
       <div class="ks"><div><b>98.4%</b><span>처음 보는 양식 정확도</span></div><div><b>52 / 52</b><span>금액 오류 탐지</span></div><div><b>11.2초</b><span>문서 1건 평균 처리</span></div></div>
-      <div class="gh"><a href="https://github.com/artaban125/TradePilot" target="_blank" rel="noopener">GitHub ↗</a></div>
+      <div class="gh"><a href="https://github.com/artaban125/TradePilot" target="_blank" rel="noopener">팀 저장소 (GitHub) ↗</a></div>
     </div>
-    <div class="vis"><div class="browser"><div class="bar"><i></i><i></i><i></i></div><img src="img/tp/source_box.jpg" alt=""></div></div>
+    <div class="vis"><div class="browser"><div class="bar"><i></i><i></i><i></i></div><img src="img/tp/source_box.jpg" alt="TradePilot 원문 위치 표시 화면"></div></div>
   </div></section>
   <div class="wrap pbody">
     <aside class="toc"><b>CONTENTS</b><a data-t="tp-1"><i>01</i>왜 만들었나</a><a data-t="tp-2"><i>02</i>사용 흐름</a><a data-t="tp-3"><i>03</i>시스템 구조</a><a data-t="tp-4"><i>04</i>핵심 기능과 구현</a><a data-t="tp-5"><i>05</i>결과</a><a data-t="tp-6"><i>06</i>시행착오</a><a data-t="tp-7"><i>07</i>나의 기여</a><div class="sw"><a class="srk" data-go="srk"><i></i>StockRuleKeeper</a><a class="cg" data-go="cg"><i></i>ClaimGuard Vision</a></div></aside>
@@ -800,7 +843,7 @@ header.hd nav .pj i,.toc .sw a i{background:var(--c)}
           <div class="step"><div class="shot"><img src="img/tp/mail.jpg" alt="송금 요청 메일"></div><div class="cap"><b><i>5</i>송금 요청 메일</b><span>검산을 통과한 송장만 코드가 메일 초안을 채우고, 사람이 확인해 [전송]해야 메일이 나갑니다.</span></div></div>
         </div>
         <h3 style="font-size:16px;margin:22px 0 10px">시연 영상</h3>
-        <div class="video-slot" data-src="video/tradepilot.mp4"><video controls preload="metadata"></video><div class="ph"><div class="play">▶</div><b>시연 영상 추가 예정</b><span class="small">video/tradepilot.mp4 파일을 넣으면 여기서 재생됩니다</span></div></div>
+        <div class="video-slot" data-src="video/tradepilot.mp4"><video controls preload="metadata" poster="video/tradepilot.jpg"></video><div class="ph"><div class="play">▶</div><b>시연 영상 추가 예정</b><span class="small">video/tradepilot.mp4 파일을 넣으면 여기서 재생됩니다</span></div></div>
       </section>
 
       <section class="card rv" id="tp-3">
@@ -824,6 +867,7 @@ header.hd nav .pj i,.toc .sw a i{background:var(--c)}
         </div>
         <dl class="stack">
           <dt>모델</dt><dd>Qwen2.5-VL-7B (QLoRA 파인튜닝, 4bit) · A.X 4.0 Light (4bit) · RapidOCR (CPU)</dd>
+          <dt>선정 이유</dt><dd>VLM은 학습 전 두 후보를 같은 송장으로 비교해 Qwen2.5-VL-7B를 골랐습니다 (InternVL3-8B보다 입력 형태별 +0.9 ~ 3.0%p, 모든 항목을 맞힌 송장 260건 중 78건 vs 59건). 번역과 해설은 A.X 4.0 Light 한 모델을 두 번 불러 GPU 한 장에 함께 올렸습니다.</dd>
           <dt>백엔드</dt><dd>FastAPI (API 21개: 분석·상태·결과·OCR·보관함·할 일·메일) · 작업 큐 · SQLite</dd>
           <dt>화면</dt><dd>React · Vite · pdf.js</dd>
           <dt>연계·배포</dt><dd>MCP 메일 서버(Python MCP SDK, Gmail SMTP / 시험용 보낸 메일함) · Docker Compose 2컨테이너 · 모델 없이 도는 목업 모드</dd>
@@ -893,6 +937,7 @@ header.hd nav .pj i,.toc .sw a i{background:var(--c)}
           <div class="trial"><div class="q"><b>문제</b>값의 원문 위치를 보여 주고 싶은데 VLM 결과에 좌표가 없음, 스캔은 글자 층도 없음</div><div class="a"><b>해결</b>전자 PDF는 pdf.js 글자 위치로, 스캔·사진은 CPU OCR API를 추가해 값 문자열을 역으로 찾음. 띄어쓰기 누락·날짜 표기 차이는 비교 규칙으로 흡수</div></div>
           <div class="trial"><div class="q"><b>문제</b>LLM에게 메일 도구 호출을 맡기니 35건 중 6건 실패, 초안만 저장하고 “전송했다”고 답함</div><div class="a"><b>해결</b>도구는 코드가 부르고 LLM은 문장만 쓰도록 역할을 나누고, 전송은 사람이 미리보기 후 [전송]해야만 실행</div></div>
         </div>
+        <div class="todo"><b>아직 못 한 것</b><ul><li>스캔 발주서에서 발행일과 납기일을 헷갈리는 경우가 남음 (시험 13종 중 1종 미통과)</li><li>여러 페이지 송장은 아직 지원하지 않음 (한 페이지 중심 처리)</li><li>선하증권·포장명세서 등 서류끼리 교차 대조하는 기능 없음</li><li>현업 실무자 대상 사용자 테스트는 진행하지 못함</li></ul></div>
       </section>
 
       <section class="card rv" id="tp-7">
@@ -911,7 +956,7 @@ header.hd nav .pj i,.toc .sw a i{background:var(--c)}
       <div class="next srk" data-go="srk"><div><small>NEXT PROJECT · 02</small><b>StockRuleKeeper</b><span>말 한 문장을 투자 원칙으로 바꾸는 LLM 앱</span></div><em>→</em></div>
     </div>
   </div>
-  <footer>© 2026 한병준 · AI 서비스 개발 포트폴리오</footer>
+  <footer>© 2026 한병준 · AI 서비스 개발 포트폴리오 · 2026.12 갱신</footer>
 </div>
 
 <!-- ============================ StockRuleKeeper ============================ -->
@@ -924,9 +969,9 @@ header.hd nav .pj i,.toc .sw a i{background:var(--c)}
       <p class="sub"><b>“영업이익 500억원 이상인 회사만 보고 싶어요.”</b> 이 한 문장을 20개 지표의 투자 원칙(수치)으로 바꾸고, 종목마다 원칙을 몇 개 지켰는지 판정서로 보여 주며, 기준을 바꾸면 결과가 어떻게 달라지는지 과거 데이터로 시뮬레이션하는 앱. 종목 추천·주가 예측은 하지 않습니다.</p>
       <div class="meta"><div><small>과정</small>DAIVE LLM 프로젝트</div><div><small>팀</small>4인</div><div><small>기간</small>2026.11.03 ~ 11.14</div><div><small>내 역할</small>PM · 데이터 호출 · UI/백엔드</div></div>
       <div class="ks"><div><b>91.7%</b><span>말→원칙 변환 (264문항)</span></div><div><b>20개</b><span>코드로 판정하는 지표</span></div><div><b>19개</b><span>직접 고친 UI 항목</span></div></div>
-      <div class="gh"><a href="https://github.com/Miita212/StockRuleKeeper" target="_blank" rel="noopener">GitHub ↗</a><a href="https://github.com/ByJn1224/stockrulekeeper-assets" target="_blank" rel="noopener">화면 자료 ↗</a></div>
+      <div class="gh"><a href="https://github.com/Miita212/StockRuleKeeper" target="_blank" rel="noopener">팀 저장소 (GitHub) ↗</a><a href="https://github.com/ByJn1224/stockrulekeeper-assets" target="_blank" rel="noopener">화면 자료 ↗</a></div>
     </div>
-    <div class="vis"><div class="pmocks"><div class="pmock"><img src="img/srk/2_clarify.png" alt=""></div><div class="pmock"><img src="img/srk/4_verdict.png" alt=""></div><div class="pmock"><img src="img/srk/5_sim_edit.png" alt=""></div></div></div>
+    <div class="vis"><div class="pmocks"><div class="pmock"><img src="img/srk/2_clarify.png" alt="StockRuleKeeper 되묻기 화면"></div><div class="pmock"><img src="img/srk/4_verdict.png" alt="StockRuleKeeper 판정서 화면"></div><div class="pmock"><img src="img/srk/5_sim_edit.png" alt="StockRuleKeeper 시뮬레이션 조건 수정 화면"></div></div></div>
   </div></section>
   <div class="wrap pbody">
     <aside class="toc"><b>CONTENTS</b><a data-t="srk-1"><i>01</i>왜 만들었나</a><a data-t="srk-2"><i>02</i>사용 흐름</a><a data-t="srk-3"><i>03</i>시스템 구조</a><a data-t="srk-4"><i>04</i>핵심 기능과 구현</a><a data-t="srk-5"><i>05</i>결과</a><a data-t="srk-6"><i>06</i>시행착오</a><a data-t="srk-7"><i>07</i>나의 기여</a><div class="sw"><a class="tp" data-go="tp"><i></i>TradePilot</a><a class="cg" data-go="cg"><i></i>ClaimGuard Vision</a></div></aside>
@@ -959,7 +1004,7 @@ header.hd nav .pj i,.toc .sw a i{background:var(--c)}
           <div class="step"><div class="shot tall contain"><img src="img/srk/6_report.png" alt="리포트"></div><div class="cap"><b><i>6</i>리포트</b><span>부채비율 30% → 24%: 조건 맞는 종목 36개 → 23개 등 전·후 비교</span></div></div>
         </div>
         <h3 style="font-size:16px;margin:22px 0 10px">시연 영상</h3>
-        <div class="video-slot" data-src="video/stockrulekeeper.mp4"><video controls preload="metadata"></video><div class="ph"><div class="play">▶</div><b>시연 영상 추가 예정</b><span class="small">video/stockrulekeeper.mp4 파일을 넣으면 여기서 재생됩니다</span></div></div>
+        <div class="video-slot" data-src="video/stockrulekeeper.mp4"><video controls preload="metadata" poster="video/stockrulekeeper.jpg"></video><div class="ph"><div class="play">▶</div><b>시연 영상 추가 예정</b><span class="small">video/stockrulekeeper.mp4 파일을 넣으면 여기서 재생됩니다</span></div></div>
       </section>
 
       <section class="card rv" id="srk-3">
@@ -975,6 +1020,7 @@ header.hd nav .pj i,.toc .sw a i{background:var(--c)}
         <div class="legend"><span><i style="background:#f1f5ff;border:1px solid #d4defa"></i>코드가 처리 (FastAPI + SQLite)</span><span><i style="background:#fff8ec;border:1px solid #f6dfb4"></i>모델이 처리</span></div>
         <dl class="stack">
           <dt>모델</dt><dd>Qwen3-8B + QLoRA (RTX 4090 학습, 4bit) · Ollama · Claude Haiku 5.5 (리포트 1회 약 1.5원)</dd>
+          <dt>선정 이유</dt><dd>같은 264문항으로 세 후보를 비교했습니다: fixed-6 8B 91.7% · v6 8B 87.1% · 4B 86.0%. 4B는 “제일 좋은 거 하나 골라줘” 같은 종목 추천 요청을 거절하지 않고 되물어, 추천하지 않는다는 앱 취지와 맞지 않았습니다.</dd>
           <dt>백엔드</dt><dd>FastAPI · SQLite (종목 113, 일봉 5.6만 행, 재무 980행) · 한국투자증권 Open API · OpenDART</dd>
           <dt>화면</dt><dd>React 18 · Vite · TypeScript · Capacitor</dd>
         </dl>
@@ -1033,6 +1079,7 @@ header.hd nav .pj i,.toc .sw a i{background:var(--c)}
           <div class="trial"><div class="q"><b>문제</b>되묻기 선택지가 떠 있는 동안 다른 말을 보내면 엉뚱한 답이 반복됨 (학습하지 않은 대화 형태)</div><div class="a"><b>해결</b>선택지가 떠 있는 동안 입력창을 잠가 한 번에 한 주제만 다루게 함, “잠가줘·풀어줘”는 화면에서 처리</div></div>
           <div class="trial"><div class="q"><b>문제</b>팀원 4명이 만든 학습 데이터를 합치자 같은 질문이 학습과 검증에 함께 들어감</div><div class="a"><b>해결</b>입력 문장 단위로 묶어 학습 5,202 · 검증 275건으로 분할, 병합 문제와 파인튜닝 설정 명세를 문서화</div></div>
         </div>
+        <div class="todo"><b>아직 못 한 것</b><ul><li>되묻기 정확도 80.6%로 세 유형 중 가장 낮음</li><li>한국투자증권 종목분석 API 종료와 키 만료로, 지금은 최신 시세 대신 저장된 데이터로 판정</li><li>리포트 문장은 외부 API(Claude Haiku)를 써서 완전한 로컬 실행은 아님</li></ul></div>
       </section>
 
       <section class="card rv" id="srk-7">
@@ -1058,7 +1105,7 @@ header.hd nav .pj i,.toc .sw a i{background:var(--c)}
       <div class="next cg" data-go="cg"><div><small>NEXT PROJECT · 03</small><b>ClaimGuard Vision</b><span>보험 사고 사진 조작을 세 모델로 찾는 심사 지원 시스템</span></div><em>→</em></div>
     </div>
   </div>
-  <footer>© 2026 한병준 · AI 서비스 개발 포트폴리오</footer>
+  <footer>© 2026 한병준 · AI 서비스 개발 포트폴리오 · 2026.12 갱신</footer>
 </div>
 
 <!-- ============================ ClaimGuard ============================ -->
@@ -1071,9 +1118,9 @@ header.hd nav .pj i,.toc .sw a i{background:var(--c)}
       <p class="sub">자동차보험 사고 사진의 <b>일반 편집 · AI 인페인팅 · 화면 재촬영</b> 흔적을 세 개의 포렌식 모델로 차례로 분석하고, 보험사 담당자가 <b>먼저 검토할 청구건과 판단 근거</b>(모델별 점수, 의심 영역 Heatmap)를 제공하는 심사 지원 시스템. 보험사기 확정 판정이 아니라 사람의 검토를 돕는 도구입니다.</p>
       <div class="meta"><div><small>과정</small>DAIVE CV 프로젝트</div><div><small>기간</small>2026.09</div><div><small>내 역할</small>PM · 모델 연동 · 판정 로직 · 심사 UI</div></div>
       <div class="ks"><div><b>0.961</b><span>FUSED 탐지 F1 (0.711에서)</span></div><div><b>0.818</b><span>조작 위치 F1 (0.314에서)</span></div><div><b>501세트</b><span>자체 파인튜닝 데이터</span></div></div>
-      <div class="gh"><a href="https://github.com/ByJn1224/claimguard-Vision" target="_blank" rel="noopener">GitHub ↗</a></div>
+      <div class="gh"><a href="https://github.com/ByJn1224/claimguard-Vision" target="_blank" rel="noopener">공개 저장소 (GitHub) ↗</a></div>
     </div>
-    <div class="vis"><div class="browser"><div class="bar"><i></i><i></i><i></i></div><img src="img/cg/result.jpg" alt=""></div></div>
+    <div class="vis"><div class="browser"><div class="bar"><i></i><i></i><i></i></div><img src="img/cg/result.jpg" alt="ClaimGuard Vision 분석 결과 화면"></div></div>
   </div></section>
   <div class="wrap pbody">
     <aside class="toc"><b>CONTENTS</b><a data-t="cg-1"><i>01</i>왜 만들었나</a><a data-t="cg-2"><i>02</i>사용 흐름</a><a data-t="cg-3"><i>03</i>시스템 구조</a><a data-t="cg-4"><i>04</i>핵심 기능과 구현</a><a data-t="cg-5"><i>05</i>결과</a><a data-t="cg-6"><i>06</i>시행착오</a><a data-t="cg-7"><i>07</i>나의 기여</a><div class="sw"><a class="tp" data-go="tp"><i></i>TradePilot</a><a class="srk" data-go="srk"><i></i>StockRuleKeeper</a></div></aside>
@@ -1106,7 +1153,7 @@ header.hd nav .pj i,.toc .sw a i{background:var(--c)}
           <div class="step"><div class="shot"><img src="img/cg/detail.jpg" alt="청구 상세"></div><div class="cap"><b><i>6</i>청구 상세 · 승인/반송</b><span>청구건의 고객 정보와 이미지별 증거를 확인하고 승인·반송합니다. 청구 심사 화면에서 ROI 임계값 설정으로도 이동합니다.</span></div></div>
         </div>
         <h3 style="font-size:16px;margin:22px 0 10px">시연 영상</h3>
-        <div class="video-slot" data-src="video/claimguard.mp4"><video controls preload="metadata"></video><div class="ph"><div class="play">▶</div><b>시연 영상 추가 예정</b><span class="small">video/claimguard.mp4 파일을 넣으면 여기서 재생됩니다</span></div></div>
+        <div class="video-slot" data-src="video/claimguard.mp4"><video controls preload="metadata" poster="video/claimguard.jpg"></video><div class="ph"><div class="play">▶</div><b>시연 영상 추가 예정</b><span class="small">video/claimguard.mp4 파일을 넣으면 여기서 재생됩니다</span></div></div>
       </section>
 
       <section class="card rv" id="cg-3">
@@ -1182,6 +1229,7 @@ header.hd nav .pj i,.toc .sw a i{background:var(--c)}
           <div class="trial"><div class="q"><b>문제</b>노트북 GPU로 대형 모델을 학습하면 VRAM 부족과 과열 위험</div><div class="a"><b>해결</b>배치 1 + 8스텝 누적, 백본 bf16 동결, 학습 전 사전 점검과 87℃ 자동 중단 감시</div></div>
           <div class="trial"><div class="q"><b>문제</b>같은 원본의 근사 중복이 학습·검증에 섞이면 점수가 부풀 위험</div><div class="a"><b>해결</b>dHash로 같은 원본을 한 그룹으로 묶어 80 / 10 / 10 분할, 검증 오류가 있으면 학습 시작 전 중단</div></div>
         </div>
+        <div class="todo"><b>아직 못 한 것</b><ul><li>검증 세트가 50세트(100장)로 작아 실제 청구 사진에서의 성능은 확인하지 못함</li><li>노트북 GPU에서 모델을 하나씩 차례로 돌려 사진이 많을수록 처리 시간이 늘어남</li></ul></div>
       </section>
 
       <section class="card rv" id="cg-7">
@@ -1199,7 +1247,7 @@ header.hd nav .pj i,.toc .sw a i{background:var(--c)}
       <div class="next tp" data-go="tp"><div><small>NEXT PROJECT · 01</small><b>TradePilot</b><span>영문 무역서류를 읽고 검산하는 사내 설치형 문서 AI</span></div><em>→</em></div>
     </div>
   </div>
-  <footer>© 2026 한병준 · AI 서비스 개발 포트폴리오</footer>
+  <footer>© 2026 한병준 · AI 서비스 개발 포트폴리오 · 2026.12 갱신</footer>
 </div>
 
 <nav class="mnav">
@@ -1229,7 +1277,6 @@ document.querySelectorAll('[data-go]').forEach(c=>c.addEventListener('click',e=>
 document.querySelectorAll('[data-home]').forEach(c=>c.addEventListener('click',e=>{e.preventDefault();show('home',c.classList.contains('back')?'work':null)}));
 document.querySelectorAll('[data-scroll]').forEach(c=>c.addEventListener('click',e=>{e.preventDefault();show('home',c.dataset.scroll)}));
 function route(){const h=location.hash.slice(1);if(PJ.includes(h))show(h);else if(h&&document.getElementById(h))show('home',h)}
-route();
 window.addEventListener('hashchange',route);
 addEventListener('scroll',()=>hd.classList.toggle('sc',scrollY>8),{passive:true});
 
@@ -1242,6 +1289,7 @@ document.querySelectorAll('.pmain section[id]').forEach(s=>tocObs.observe(s));
 const rvObs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rvObs.unobserve(e.target)}}),{threshold:.08});
 function revealCheck(){document.querySelectorAll('.view.on .rv:not(.in)').forEach(r=>rvObs.observe(r))}
 revealCheck();
+route(); // 주소에 #tp 등이 붙어 있으면 해당 화면으로 (등장 효과 준비 뒤에 실행)
 
 // 없는 캡처는 자리만 표시
 document.querySelectorAll('.shot img').forEach(img=>{
@@ -1252,7 +1300,7 @@ document.querySelectorAll('.shot img').forEach(img=>{
 const lb=document.getElementById('lb');
 document.querySelectorAll('.shot').forEach(s=>s.onclick=()=>{
   if(s.classList.contains('missing'))return;
-  const img=s.querySelector('img'); lb.querySelector('img').src=img.src;
+  const img=s.querySelector('img'); lb.querySelector('img').src=img.src; lb.querySelector('img').alt=img.alt;
   lb.querySelector('div').textContent=s.parentElement.querySelector('.cap b')?.innerText.replace(/^\d+/,'')||img.alt;
   lb.classList.add('on');
 });
