@@ -1311,9 +1311,10 @@ document.querySelectorAll('.shot').forEach(s=>s.onclick=()=>{
 lb.onclick=()=>lb.classList.remove('on');
 document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
 
-// 시연 영상: 파일이 있으면 재생, 없으면 빈칸 안내
+// 시연 영상: 처음부터 보여 주고, 파일을 못 불러올 때만 빈칸 안내
+// (휴대폰 브라우저는 재생을 누르기 전까지 영상 정보를 받지 않아, 받을 때까지 숨기면 계속 안 보임)
 document.querySelectorAll('.video-slot').forEach(slot=>{
-  const v=slot.querySelector('video'); slot.classList.add('empty');
+  const v=slot.querySelector('video');
   v.addEventListener('loadedmetadata',()=>slot.classList.remove('empty'));
   v.addEventListener('error',()=>slot.classList.add('empty'));
   v.src=slot.dataset.src;
