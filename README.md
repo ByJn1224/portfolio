@@ -6,10 +6,10 @@
 
 ## 바로 보기
 
-| 버전 | 웹사이트 | PDF |
+| 구분 | 웹사이트 | PDF |
 |---|---|---|
-| **v3** · 범용 | [byjn1224.github.io/portfolio](https://byjn1224.github.io/portfolio/) | [PDF 열기](https://byjn1224.github.io/portfolio/hanbyungjun_portfolio.pdf) |
-| **v4** · AI 서비스 개발 · PM | [byjn1224.github.io/portfolio/index_v4.html](https://byjn1224.github.io/portfolio/index_v4.html) | [PDF 열기](https://byjn1224.github.io/portfolio/hanbyungjun_portfolio_v4.pdf) |
+| **범용** | [byjn1224.github.io/portfolio](https://byjn1224.github.io/portfolio/) | [PDF 열기](https://byjn1224.github.io/portfolio/hanbyungjun_portfolio.pdf) |
+| **재무 AI** · AI 서비스 개발 · PM | [byjn1224.github.io/portfolio/finance.html](https://byjn1224.github.io/portfolio/finance.html) | [PDF 열기](https://byjn1224.github.io/portfolio/hanbyungjun_portfolio_finance.pdf) |
 
 휴대폰에서도 볼 수 있습니다. 각 프로젝트 화면에 시연 영상이 들어 있습니다.
 
